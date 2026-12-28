@@ -1,26 +1,10 @@
-name: Publicar Release do instalador
-on:
-push:
-paths:
-- ".github/workflows/publicar-release.yml"
-workflow_dispatch:
-permissions:
-contents: write
-jobs:
-release:
-runs-on: ubuntu-latest
-steps:
-- name: Baixar APK aprovado e conferir integridade
-run: |
-curl -fL "https://muse.ai/files/1591729297346975/1527071292631953/2ysavo2o17x5jiwi6dsgfvw8/minhas-rotas-1-4-15.apk" -o minhas-rotas-comerciais.apk
-echo "cfe5c214956f74869b8b2f736768e6e5f28e451f2ab56964d6da8eee9f146f6b minhas-rotas-comerciais.apk" | sha256sum -c -
-test "$(stat -c%s minhas-rotas-comerciais.apk)" = "3171229"
-- name: Criar ou atualizar Release v1.4.15
-env:
-GH_TOKEN: ${{ github.token }}
-run: |
-if gh release view v1.4.15 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-gh release upload v1.4.15 minhas-rotas-comerciais.apk --clobber --repo "$GITHUB_REPOSITORY"
-else
-gh release create v1.4.15 minhas-rotas-comerciais.apk --repo "$GITHUB_REPOSITORY" --title "Minhas Rotas Comerciais 1.4.15" --notes "Instalador Android 1.4.15 (versionCode 20). Baixe pela página oficial: https://minhas-rotas-comerciais.web.app/ — instale por cima, sem desinstalar, para manter seus dados."
-fi
+{"name": "Publicar Release do instalador", "on": {"push": {"paths": [".github/workflows/publicar-release.yml"]}, "workflow_dispatch": null}, "permissions": {"contents": "write"}, "jobs": {"release": {"runs-on": "ubuntu-latest", "steps": [{"name": "Baixar APK aprovado e conferir integridade", "run": "curl -fL "https://muse.ai/files/1591729297346975/1527071292631953/2ysavo2o17x5jiwi6dsgfvw8/minhas-rotas-1-4-15.apk" -o minhas-rotas-comerciais.apk\necho "cfe5c214956f74869b8b2f736768e6e5f28e451f2ab56964d6da8eee9f146f6b minhas-rotas-comerciais.apk" | sha256sum -c -\ntest "
+(
+𝑠
+𝑡
+𝑎
+𝑡
+−
+𝑐
+(stat−c
+{{ github.token }}"}, "run": "if gh release view v1.4.15 --repo "GITHUB_REPOSITORY\" >/dev/null 2>&1; then\n gh release upload v1.4.15 minhas-rotas-comerciais.apk --clobber --repo \"GITHUB_REPOSITORY"\nelse\n gh release create v1.4.15 minhas-rotas-comerciais.apk --repo "$GITHUB_REPOSITORY" --title "Minhas Rotas Comerciais 1.4.15" --notes "Instalador Android 1.4.15 (versionCode 20). Baixe pela pagina oficial: https://minhas-rotas-comerciais.web.app/ - instale por cima, sem desinstalar, para manter seus dados."\nfi\n"}]}}}
