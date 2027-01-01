@@ -1,13 +1,13 @@
 {
-  "versionName": "1.4.21",
+  "versionName": "1.4.24",
   "apk": {
-    "url": "https://muse.ai/files/1591729297346975/1163768429864663/gf4o0q6vjmh32rh6k5y1kaxv/rotas-1421-instalar.apk",
-    "sha256": "b5b729bd328f2d1b1b0ebf924739102da883af54cc8cd1a584bd869040a7a0a1",
-    "tamanhoBytes": 3281821
+    "url": "https://muse.ai/files/1591729297346975/1626770242542555/7efy6x10hdf834cevcpqs8h7/minhas-rotas-comerciais.apk",
+    "sha256": "cde3e58653968c683720f6ad9abf252c8d8f1804405ad66eaa37ba4a9d729dbb",
+    "tamanhoBytes": 3371933
   },
   "windows": {
-    "url": "https://muse.ai/files/1591729297346975/1225814229785060/7palrtao7nl7e3vtdgth8spj/Minhas-Rotas-Comerciais-Setup-1.4.21.exe",
-    "sha256": "12066aeb5fd6d874fbd4628c1ccd04da15f37feebbebe3cf0d78c328fd37ad60",
-    "tamanhoBytes": 79896396
+    "url": "https://muse.ai/files/1591729297346975/1893753848638564/4pzr1xydwqf5xm3j091jxlyv/Minhas-Rotas-Comerciais-Setup-1.4.24.exe",
+    "sha256": "b48914fa2a062141b690d812614f41f4c475f7ed31958dd8dd030b49b4cc7a4d",
+    "tamanhoBytes": 79963840
   }
 }
